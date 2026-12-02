@@ -13,17 +13,12 @@ namespace day_1 {
     std::vector<std::pair<int, int>> getCountsSorted(std::vector<int> input) {
         std::map<int, int> intCount = {};
         for (int i = 0; i < input.size(); ++i) {
-            if(intCount.count(input[i])){
-                intCount[input[i]]++;
-            }else{
-                intCount.insert({input[i], 1});
-
-            }
+            intCount[input[i]]++;
         }
         return sortByValue(intCount);
     }
 
-    std::vector<int> nMostCommon(int n, std::vector<int> input) {
+    std::vector<int> nMostCommon(int n, const std::vector<int>& input) {
         std::vector<std::pair<int, int>> sortedCounts = getCountsSorted(input);
         std::vector<int> result;
         for (int i = 0; i < n && i < sortedCounts.size(); ++i) {
@@ -32,7 +27,7 @@ namespace day_1 {
         return result;
     }
 
-    std::vector<int> nLeastCommon(int n, std::vector<int> input) {
+    std::vector<int> nLeastCommon(int n, const std::vector<int>& input) {
         std::vector<std::pair<int, int>> sortedCounts = getCountsSorted(input);
         std::vector<int> result;
         for (int i = sortedCounts.size()-1; i >= 0 && n > 0; --i) {
@@ -42,7 +37,7 @@ namespace day_1 {
         return result;
     }
     
-    int product(std::vector<int> input) {
+    int product(const std::vector<int>& input) {
         int result = 1;
         for (int i = 0; i < input.size(); ++i) {
             result *= input[i];
