@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 #include "day_1.hpp"
 
-TEST(nMostCommon, ExampleInput)
+TEST(Day1Test, nMostCommon)
 {
     // Arrange
     std::vector<int> exampleInput = {57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76};
@@ -12,7 +12,7 @@ TEST(nMostCommon, ExampleInput)
     EXPECT_EQ(result, expected);
 }
 
-TEST(nLeastCommon, ExampleInput)
+TEST(Day1Test, nLeastCommon)
 {
     // Arrange
     std::vector<int> exampleInput = {57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76};
@@ -24,7 +24,7 @@ TEST(nLeastCommon, ExampleInput)
 }
 
 
-TEST(product, ExampleInput)
+TEST(Day1Test, product)
 {
     // Arrange
     std::vector<int> exampleInput = {57, 43, 76};
