@@ -29,7 +29,6 @@ namespace day_2 {
     }
 
     int getLongestDistance(const string& input) {
-
         std::map<char, int> waypointCount = {};
         for(int i = 0; i < input.length(); i++) {
             waypointCount[input[i]]++;
